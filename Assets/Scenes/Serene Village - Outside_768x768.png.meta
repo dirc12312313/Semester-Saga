@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: a453dc24128b7d14586823b07da34efe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -658118795967663668
+    second: Serene Village - Outside_768x768_0
+  - first:
+      213: -507503180826900031
+    second: Serene Village - Outside_768x768_1
+  - first:
+      213: 2803124501508734296
+    second: Serene Village - Outside_768x768_2
+  - first:
+      213: -6538938279586271738
+    second: Serene Village - Outside_768x768_3
+  - first:
+      213: -2734725546552726415
+    second: Serene Village - Outside_768x768_4
+  - first:
+      213: -314433055870405172
+    second: Serene Village - Outside_768x768_5
+  - first:
+      213: -1646712053196572076
+    second: Serene Village - Outside_768x768_6
+  - first:
+      213: 6372332537549331541
+    second: Serene Village - Outside_768x768_7
+  - first:
+      213: 5018504063587315161
+    second: Serene Village - Outside_768x768_8
+  - first:
+      213: -3495171924748154782
+    second: Serene Village - Outside_768x768_9
+  - first:
+      213: -3065354471645177216
+    second: Serene Village - Outside_768x768_10
+  - first:
+      213: -5586825306106083645
+    second: Serene Village - Outside_768x768_11
+  - first:
+      213: -8811085604200837376
+    second: Serene Village - Outside_768x768_12
+  - first:
+      213: -385405002719133495
+    second: Serene Village - Outside_768x768_13
+  - first:
+      213: -8905617335713187113
+    second: Serene Village - Outside_768x768_14
+  - first:
+      213: 1958388350311501265
+    second: Serene Village - Outside_768x768_15
+  - first:
+      213: 3829543258205092792
+    second: Serene Village - Outside_768x768_16
+  - first:
+      213: 450780381536288580
+    second: Serene Village - Outside_768x768_17
+  - first:
+      213: -4920809206973106543
+    second: Serene Village - Outside_768x768_18
+  - first:
+      213: 7553998263622239155
+    second: Serene Village - Outside_768x768_19
+  - first:
+      213: 6976329327835527045
+    second: Serene Village - Outside_768x768_20
+  - first:
+      213: 4594700886234790406
+    second: Serene Village - Outside_768x768_21
+  - first:
+      213: 2080411190175150846
+    second: Serene Village - Outside_768x768_22
+  - first:
+      213: 5502162627394010000
+    second: Serene Village - Outside_768x768_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Serene Village - Outside_768x768_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 527
+        width: 385
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1f6522174edd6f0800000000000000
+      internalID: -658118795967663668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serene Village - Outside_768x768_1
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 575
+        width: 182
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c98e60cb8cf4f8f0800000000000000
+      internalID: -507503180826900031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serene Village - Outside_768x768_2
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 479
+        width: 98
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d3f9de1e2b6e620800000000000000
+      internalID: 2803124501508734296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serene Village - Outside_768x768_3
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 671
+        width: 95
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e6e0d87460145a0800000000000000
+      internalID: -6538938279586271738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serene Village - Outside_768x768_4
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 638
+        width: 47
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ce987ca9d4c0ad0800000000000000
+      internalID: -2734725546552726415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serene Village - Outside_768x768_5
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 383
+        width: 86
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc534373dc8e2abf0800000000000000
+      internalID: -314433055870405172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serene Village - Outside_768x768_6
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 488
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a3dddbc14b529e0800000000000000
+      internalID: -1646712053196572076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serene Village - Outside_768x768_7
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 482
+        width: 44
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c9a4b4ea21f6850800000000000000
+      internalID: 6372332537549331541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serene Village - Outside_768x768_8
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 482
+        width: 44
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dde9fd4bde45a540800000000000000
+      internalID: 5018504063587315161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serene Village - Outside_768x768_9
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 434
+        width: 44
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 268c77417a7ae7fc0800000000000000
+      internalID: -3495171924748154782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serene Village - Outside_768x768_10
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 479
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a1fe6595ca575d0800000000000000
+      internalID: -3065354471645177216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serene Village - Outside_768x768_11
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 383
+        width: 218
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c6426ffbfb9772b0800000000000000
+      internalID: -5586825306106083645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serene Village - Outside_768x768_12
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 440
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f0d0c735cb8b580800000000000000
+      internalID: -8811085604200837376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serene Village - Outside_768x768_13
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 434
+        width: 44
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c084462134c6aaf0800000000000000
+      internalID: -385405002719133495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serene Village - Outside_768x768_14
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 431
+        width: 50
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da31479734e86480800000000000000
+      internalID: -8905617335713187113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serene Village - Outside_768x768_15
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 431
+        width: 41
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd849024d79d2b10800000000000000
+      internalID: 1958388350311501265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serene Village - Outside_768x768_16
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 290
+        width: 146
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb7e45bd45452530800000000000000
+      internalID: 3829543258205092792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serene Village - Outside_768x768_17
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 287
+        width: 26
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f7f216e5e714600800000000000000
+      internalID: 450780381536288580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serene Village - Outside_768x768_18
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 287
+        width: 50
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19675ea0916c5bbb0800000000000000
+      internalID: -4920809206973106543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serene Village - Outside_768x768_19
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 191
+        width: 182
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b30f11e56135d860800000000000000
+      internalID: 7553998263622239155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serene Village - Outside_768x768_20
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 194
+        width: 98
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587b6cdbf86e0d060800000000000000
+      internalID: 6976329327835527045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serene Village - Outside_768x768_21
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 287
+        width: 95
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a723dbc18a3cf30800000000000000
+      internalID: 4594700886234790406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serene Village - Outside_768x768_22
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 254
+        width: 47
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef2332974fa1fdc10800000000000000
+      internalID: 2080411190175150846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Serene Village - Outside_768x768_23
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 0
+        width: 218
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09bff3602cb9b5c40800000000000000
+      internalID: 5502162627394010000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Serene Village - Outside_768x768_0: -658118795967663668
+      Serene Village - Outside_768x768_1: -507503180826900031
+      Serene Village - Outside_768x768_10: -3065354471645177216
+      Serene Village - Outside_768x768_11: -5586825306106083645
+      Serene Village - Outside_768x768_12: -8811085604200837376
+      Serene Village - Outside_768x768_13: -385405002719133495
+      Serene Village - Outside_768x768_14: -8905617335713187113
+      Serene Village - Outside_768x768_15: 1958388350311501265
+      Serene Village - Outside_768x768_16: 3829543258205092792
+      Serene Village - Outside_768x768_17: 450780381536288580
+      Serene Village - Outside_768x768_18: -4920809206973106543
+      Serene Village - Outside_768x768_19: 7553998263622239155
+      Serene Village - Outside_768x768_2: 2803124501508734296
+      Serene Village - Outside_768x768_20: 6976329327835527045
+      Serene Village - Outside_768x768_21: 4594700886234790406
+      Serene Village - Outside_768x768_22: 2080411190175150846
+      Serene Village - Outside_768x768_23: 5502162627394010000
+      Serene Village - Outside_768x768_3: -6538938279586271738
+      Serene Village - Outside_768x768_4: -2734725546552726415
+      Serene Village - Outside_768x768_5: -314433055870405172
+      Serene Village - Outside_768x768_6: -1646712053196572076
+      Serene Village - Outside_768x768_7: 6372332537549331541
+      Serene Village - Outside_768x768_8: 5018504063587315161
+      Serene Village - Outside_768x768_9: -3495171924748154782
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

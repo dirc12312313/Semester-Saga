@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5244479da0843ed409ed70904bc83303, type: 3}
+  m_Name: DialogueNPC
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueNPC
+  npcName: Classmate 2
+  npcPortrait: {fileID: 438895471204581479, guid: 248940e04c2a8f24a9530ec6e80fc543, type: 3}
+  dialogueLines:
+  - This exam is something isn't,
+  - I just studied earlier this morning...
+  autoProgressLines: 0100
+  autoProgressDelay: 1.5
+  typingSpeed: 0.05
+  voicesound: {fileID: 0}
+  voicePitch: 1
